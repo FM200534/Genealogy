@@ -1,0 +1,30 @@
+@startuml
+' Ustawienia stylu
+skinparam linetype ortho
+skinparam packageStyle rectangle
+
+' Definicje osób
+object "Jan\n(dziadek)" as Jan
+object "Maria\n(babcia)" as Maria
+
+object "Piotr\n(ojciec)" as Piotr
+object "Anna\n(matka)" as Anna
+
+object "Kasia\n(córka)" as Kasia
+object "Tomek\n(syn)" as Tomek
+
+' Relacje małżeńskie
+Jan -- Maria : małżeństwo
+Piotr -- Anna : małżeństwo
+
+' Relacje rodzic-dziecko
+Jan -- Piotr
+Maria -- Piotr
+
+Piotr -- Kasia
+Anna -- Kasia
+
+Piotr -- Tomek
+Anna -- Tomek
+
+@enduml
